@@ -93,23 +93,12 @@ manual processes, and building scalable cloud-native environments.
 
 ---
 
-## 📊 GitHub Statistics
+## 🚀 Most Used Languages
 
 <p align="center">
   <img
-    src="https://github-stats-extended.vercel.app/api?username=ArshiaQasemi&show_icons=true&theme=github_dark&hide_border=true"
-    alt="GitHub Statistics"
-    height="180"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArshiaQasemi&layout=compact&theme=github_dark&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=ArshiaQasemi&layout=normal&langs_count=6&theme=tokyonight&hide_border=true&disable_animations=false&cache_seconds=86400"
     alt="Most Used Languages"
-    height="180"
+    width="500"
   />
-</p>
-
----
-
-<p align="center">
-  <i>Automate. Secure. Monitor. Improve. 🚀</i>
 </p>
