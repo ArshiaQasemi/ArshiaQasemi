@@ -93,7 +93,7 @@ manual processes, and building scalable cloud-native environments.
 
 ---
 
-## 🚀 Most Used Languages
+## 🚀 Github Stats
 
 <p align="center">
   <img
